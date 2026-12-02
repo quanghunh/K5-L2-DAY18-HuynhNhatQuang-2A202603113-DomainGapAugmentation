@@ -4,7 +4,7 @@ Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự
 
 Mã số: 2A202603113
 Link fork GitHub: https://github.com/quanghunh/K5-L2-DAY18-HuynhNhatQuang-2A202603113-DomainGapAugmentation
-Nơi train và thiết bị (CPU/GPU): GPU Tesla T4 — Google Colab cho real_only, synth_only, thu1; Kaggle cho thu2 đến thu7 (thu2 chạy trên cả hai nơi cho cùng 53.2 AP50 với seed 0)
+Nơi train và thiết bị (CPU/GPU): GPU Tesla T4, Google Colab cho real_only, synth_only, thu1; Kaggle cho thu2 đến thu7.
 
 ## 1. Dữ liệu và rà nhãn
 
