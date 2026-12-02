@@ -1,0 +1,83 @@
+{
+  "name": "thu7",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Person là lớp yếu nhất vì 30 ảnh thật chỉ có 15 người, nên tạo 1 bản sao mỗi ảnh thật và dán thêm tối đa 3 người cắt từ simulator, kỳ vọng AP50 person tăng so với thu2.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 61,
+  "labels": "d28c8dd94bdc",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 13,
+        "fp": 14,
+        "ap50": 38.7,
+        "recall": 54.2,
+        "precision": 48.1
+      },
+      "car": {
+        "support": 101,
+        "tp": 67,
+        "fp": 17,
+        "ap50": 72.4,
+        "recall": 66.3,
+        "precision": 79.8
+      },
+      "all": {
+        "support": 125,
+        "tp": 80,
+        "fp": 31,
+        "ap50": 55.6,
+        "recall": 64.0,
+        "precision": 72.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

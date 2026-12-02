@@ -1,0 +1,15 @@
+{
+  "note": "Ảnh test thật đều là ban ngày, trời quang, nên chỉ lấy synth ban ngày, không mưa, không sương để giảm domain gap, kỳ vọng AP50 thật tăng so với thu2.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

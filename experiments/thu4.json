@@ -1,0 +1,13 @@
+{
+  "note": "Person là lớp yếu nhất, nên chỉ lấy ảnh synth có ít nhất 1 người để model học thêm người, kỳ vọng AP50 person tăng so với thu2.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "min_person": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

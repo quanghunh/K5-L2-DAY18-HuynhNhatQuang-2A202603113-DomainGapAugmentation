@@ -1,0 +1,16 @@
+{
+  "note": "Person là lớp yếu nhất vì 30 ảnh thật chỉ có 15 người, nên tạo 1 bản sao mỗi ảnh thật và dán thêm tối đa 3 người cắt từ simulator, kỳ vọng AP50 person tăng so với thu2.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,14 @@
+{
+  "note": "Model hay bỏ sót xe nhỏ ở xa và xe bị cắt ở mép ảnh, nên thêm mosaic ghép 4 ảnh để tạo nhiều vật nhỏ và vật bị cắt, kỳ vọng recall và AP50 thật tăng so với thu2.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

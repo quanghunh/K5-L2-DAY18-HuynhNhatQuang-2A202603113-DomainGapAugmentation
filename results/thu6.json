@@ -1,0 +1,81 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Model hay bỏ sót xe nhỏ ở xa và xe bị cắt ở mép ảnh, nên thêm mosaic ghép 4 ảnh để tạo nhiều vật nhỏ và vật bị cắt, kỳ vọng recall và AP50 thật tăng so với thu2.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 66,
+  "labels": "d28c8dd94bdc",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 8,
+        "fp": 14,
+        "ap50": 28.0,
+        "recall": 33.3,
+        "precision": 36.4
+      },
+      "car": {
+        "support": 101,
+        "tp": 62,
+        "fp": 15,
+        "ap50": 72.0,
+        "recall": 61.4,
+        "precision": 80.5
+      },
+      "all": {
+        "support": 125,
+        "tp": 70,
+        "fp": 29,
+        "ap50": 50.0,
+        "recall": 56.0,
+        "precision": 70.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
